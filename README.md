@@ -96,6 +96,22 @@ I engineer the platform underneath development teams so they can ship and operat
 
 🔗 [Repository](https://github.com/flovearth/22_jenkins-disaster-recovery)
 
+### 🍪 Cookie Rejector Pruva: Chrome extension
+
+**What it is:** an open-source Chrome (Manifest V3) extension that automatically rejects non-essential cookies on cookie consent banners.
+
+**The problem it solves:** many consent banners make "Accept all" the easiest choice, while rejecting tracking takes extra clicks on every site. Many people end up accepting tracking they did not want. The extension makes the privacy-friendly choice the default.
+
+**What I built:**
+
+- **Automatic rejection** across major consent platforms (OneTrust, Cookiebot, Didomi, Sourcepoint, Usercentrics and others), inside iframes and shadow DOM, with retries for banners that load late
+- **"Manage preferences" handling:** switches off analytics, marketing and advertising categories when there is no reject button
+- **Safety guardrails:** only acts in a cookie or consent context, never clicks sign-in, checkout or payment buttons or external links, and caps its attempts per page
+- **Privacy by design:** no network requests, no remote code and no analytics; settings and counters stay in Chrome's own storage
+- English and Turkish wording, plus a popup with an on/off switch, mode selection and statistics
+
+🔗 [Repository](https://github.com/flovearth/pruva-cookie-rejector)
+
 ### 🐳 Docker and Docker Compose installer
 
 **What it is:** a ready-to-use Bash script that installs Docker and Docker Compose securely on Ubuntu virtual machines, bare-metal servers, cloud instances and development workstations.
